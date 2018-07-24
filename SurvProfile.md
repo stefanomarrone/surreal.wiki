@@ -24,7 +24,7 @@ Below some screenshots that illustrate the application of the profile to a runni
 
 ![ProfileApplication4](figs/SurvProfile4.png "Assignment of tagged-values to service cases")
 
-![ProfileApplication6](figs/SurvProfile5.png "Assignment of tagged-values to misuse cases")
+![ProfileApplication6](figs/SurvProfile6.png "Assignment of tagged-values to misuse cases")
 
 ![ProfileApplication9](figs/SurvProfile9.png "Stereotyping constraints for the service modes definition")
 
