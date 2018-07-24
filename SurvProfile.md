@@ -9,9 +9,9 @@ The following picture shows the profile.
 
 ![SurvivabilityProfile](figs/Survivability.profile.png "Survivability Profile")
 
-* MisuseCase Extensions: includes the set of stereotypes used to annotate a Use Case diagram
-* SurvivabilityModel Extensions: includes the set of stereotypes used to generate the Survivability Analysis Model (SAM) 
-* Types Library: includes the enumeration and data-types used to define the stereotype tags
+* MisuseCaseExtensions: includes the set of stereotypes used to annotate a Use Case diagram
+* SAMExtensions: includes the set of stereotypes used to generate the Survivability Analysis Model (SAM) 
+* SurvTypes: includes the enumeration and data-types used to define the stereotype tags
 
 Below some screenshots that illustrate the application of the profile to a running example.
 
@@ -28,7 +28,12 @@ Below some screenshots that illustrate the application of the profile to a runni
 
 ![ProfileApplication9](figs/SurvProfile9.png "Stereotyping constraints for the service modes definition")
 
+Although the SAMExtensions are used by the tool to generate the SAM model, the following screenshot
+shows the application of mode/scenario stereotypes to state/transitions of a State Machine model: 
+
 ![ProfileApplication11](figs/SurvProfile11.png "Stereotyping modes/scenarios in the SAM")
+
+The following screenshot shows the final model in the UML Model Editor view:
 
 ![ProfileApplication12](figs/SurvProfile12.png "UML Model Editor view of the running example")
 
