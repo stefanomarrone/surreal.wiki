@@ -31,7 +31,7 @@ Below some screenshots that illustrate the application of the profile to a runni
 Although the SAMExtensions are used by the tool to generate the SAM model, the following screenshot
 shows the application of mode/scenario stereotypes to state/transitions of a State Machine model: 
 
-![ProfileApplication11](figs/SurvProfile11.png "Stereotyping modes/scenarios in the SAM")
+![ProfileApplication10](figs/SurvProfile10.png "Stereotyping modes/scenarios in the SAM")
 
 The following screenshot shows the final model in the UML Model Editor view:
 
